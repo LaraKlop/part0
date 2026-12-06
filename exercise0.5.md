@@ -17,4 +17,5 @@ server -->> browser: Javascript code fetches JSON data
 
 %% the user fills in a note on the form%%
 browser ->> server: POST https://studies.cs.helsinki.fi/exampleapp/new_note_spa
+server --> browser: 201 (note created)
 ```
